@@ -18,6 +18,8 @@ import { MissedTasksDetails} from "./pages/MissedTasksDetails";
 import { TaskSubmission } from "./pages/TaskSubmission";
 import { ReasonForm } from "./pages/ReasonForm";
 import { SnackbarProvider } from 'notistack';
+import { Messages } from './pages/Messages';
+import { Chat } from './pages/Chat';
 
 
 function App() {
@@ -31,7 +33,7 @@ function App() {
           <Route path="/signup" element={<Signup />} />
           <Route path="/signin" element={<Signin />} />
           <Route path="/dashboard" element={<Dashboard />} />
-          <Route path="/home" element={<Home />} />
+          <Route path="*" element={<Home />} />
           <Route path="/assigntask" element={<Assigntask />} />
           <Route path="/taskform" element={<Taskform />} />
           <Route path="/tasksassigned" element={<OngoingTasksDetails />} />
@@ -40,6 +42,8 @@ function App() {
           <Route path="/missedtasks" element={<MissedTasksDetails />} />
           <Route path="/tasksubmissionform" element={<TaskSubmission />} />
           <Route path="/reasonform" element={<ReasonForm />} />
+          <Route path="/chat" element={<Chat />} />
+          <Route path="/test" element={<Messages />} />
         </Routes>
       </BrowserRouter>
       </SnackbarProvider>

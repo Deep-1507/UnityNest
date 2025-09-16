@@ -39,7 +39,8 @@ const User = ({ user }) => {
         <div className=" text-7xl font-bold">Welcome!</div>
 
         <div className="flex flex-col items-center mt-16 p-8 shadow-xl shadow-customGreen rounded-lg">
-        <div className="text-4xl font-semibold  underline decoration-customGreen">User Details</div>
+        <div className="text-4xl font-semibold  underline d
+        ecoration-customGreen">User Details</div>
         <div className="flex flex-col justify-between text-justify pt-8 ">
         <p className="pt-4"><strong>UID:</strong> {user._id}</p>
         <p className="pt-4"><strong>Name:</strong> {user.firstName} {user.lastName}</p>
